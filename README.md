@@ -1,7 +1,5 @@
 # Deep networks, dynamical systems and activation plateaus
 
-Ben Meiring
-
 ## 1 Mysterious phenomena in deep learning
 
 A common way to interpret a neural network is as a computer program, with each layer performing a set of operations. During training the network develops circuits facilitating interactions between features to implement some algorithm. Some examples of this include induction circuits in two-layer transformers [[1](#ref-1)] and modular arithmetic circuits in single-layer transformers [[2](#ref-2)].

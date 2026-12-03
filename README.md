@@ -111,6 +111,9 @@ Interestingly, learning then continues to induce substantial changes in the infe
 
 **Figure 2.** Evolution of the inference trajectories (top row) and corresponding decision boundaries in input space (bottom row) during training. From left to right: initialization, approximately affine fit, perfect classification of the training samples, and late-time contraction. The dashed line indicates an affine fit to the decision boundary. At late optimization times, the decision boundary becomes extremely sharp, indicating a signature of an activation plateau.
 
+<a name="gif-inference-trajectories"></a>
+<a name="gif-activation-plateaus"></a>
+
 <p align="center">
   <img src="figures/crescent_training_smooth_faster.gif" width="48%" alt="Inference trajectories during training">
   <img src="figures/activation_plateaus_training.gif" width="48%" alt="Activation plateaus during training">
@@ -152,6 +155,8 @@ The extreme contraction of the trajectories observed at late times can be unders
 A striking feature of these contracting solutions is their potential effect on generalization. In Fig. [3](#fig-generalization), we construct a circle of radius $`r=0.03`$ around each target at $`s=1`$ and propagate these circles backwards through the network.
 
 <a name="fig-generalization"></a>
+
+<a name="gif-target-loops"></a>
 
 ![Figure 3](figures/backward_target_loops.gif)
 

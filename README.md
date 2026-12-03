@@ -183,6 +183,7 @@ As a final note on this project's contribution to AI safety, it is important to 
 I had really helpful discussions on this topic with Louis Jaburi, Max Hennick, Matthias Dellago, Brianna Grado-White, and Charles Renshaw-Whitman.
 
 ---
+## Appendix
 
 <a name="app-hamiltonian"></a>
 

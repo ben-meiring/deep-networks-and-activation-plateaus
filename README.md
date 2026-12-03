@@ -485,3 +485,7 @@ Setting $`s_0=0`$ or $`s_0=1`$ gives the volume profile for a region propagated 
 [^3]: We find similar qualitative behaviour with different choices of initialization. Initializing $`A_{\ell,ab}`$ smaller gives us a more well defined affine regime during training, as the activation patterns take some time to become non-degenerate. Larger $`B_{\ell,ab}`$ initialization makes the velocity field look less smooth, but the same late time solution is found.
 
 [^4]: Activation steering is dual-use but a relatively blunt instrument. We might struggle to improve performance on tasks where models are already strong (such as reasoning), while benefiting considerably in areas where we currently have limited control over model behaviour.
+
+---
+
+[Experiment data, model checkpoints and training code](experiment/README.md)

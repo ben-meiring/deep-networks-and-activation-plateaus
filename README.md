@@ -178,6 +178,10 @@ An important weakness is that we have not yet made the connection between deep r
 
 As a final note on this project's contribution to AI safety, it is important to weigh the potential benefits of increased interpretability against the potential harm from advancing capabilities research. The pathways from understanding activation-space geometry to improved safety (steering, monitoring, detecting undesirable representations) seem clearer than those for improved capabilities.[^4] I expect the safety benefits of this kind research to outweigh its capability benefits, but my thoughts are still evolving on this topic and I'm open to discussion on this.
 
+## Acknowledgements
+
+I had really helpful discussions on this topic with Louis Jaburi, Max Hennick, Matthias Dellago, Brianna Grado-White, and Charles Renshaw-Whitman.
+
 ---
 
 <a name="app-hamiltonian"></a>
@@ -432,6 +436,7 @@ Taking the determinant of this transformation gives
 ```
 
 Setting $`s_0=0`$ or $`s_0=1`$ gives the volume profile for a region propagated forwards from the input or backwards from the output, respectively.
+
 
 ## References
 

@@ -16,7 +16,19 @@ g++ -O3 -march=native -ffast-math -fopenmp-simd train.cpp -o train
 ./train 120000
 ```
 
-Minor numerical differences are possible across compilers and CPUs. The original rendering scripts and training logs are not yet in this directory.
+Minor numerical differences are possible across compilers and CPUs. The archived training history and console output are in `training.csv` and `run.log`.
+
+## Rendering the archived run
+
+Requires NumPy, Matplotlib and Pillow. From this directory, run:
+
+```sh
+python restore_checkpoints.py
+python render.py --no-gif
+python render_smooth.py
+```
+
+Keep all three checkpoint parts: together they reconstruct the exact archived `checkpoints.npz`. The two rendering scripts cover the original crescent snapshots, decision boundaries and training animation; the separate scripts for the supplementary plateau, target-loop and sharpness figures have not all been archived here.
 
 ## Selected checkpoints
 
